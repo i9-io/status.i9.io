@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T04:46:14Z",
+  "generated_at": "2026-12-02T05:13:17Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -229,13 +229,13 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "448 commits behind main; 13 served changes not live"
+      "detail": "450 commits behind main; 13 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "1 unreleased, oldest 3 min; newest release on the asset host: yes"
+      "detail": "2 unreleased, oldest 28 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
@@ -248,6 +248,12 @@
       "label": "Hubble",
       "state": "fail",
       "detail": "failure, 23 h ago"
+    },
+    {
+      "section": "Internal",
+      "label": "Fermi",
+      "state": "ok",
+      "detail": "admitted"
     }
   ]
 }
