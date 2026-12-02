@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T21:10:51Z",
+  "generated_at": "2026-12-02T21:53:35Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -229,7 +229,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "469 commits behind main; 13 served changes not live"
+      "detail": "470 commits behind main; 13 served changes not live"
     },
     {
       "section": "Internal",
@@ -247,7 +247,7 @@
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 15 h ago"
+      "detail": "failure, 16 h ago"
     },
     {
       "section": "Internal",
