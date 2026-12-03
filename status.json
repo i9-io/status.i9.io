@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T01:10:08Z",
+  "generated_at": "2026-12-03T09:50:42Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -156,8 +156,8 @@
     {
       "section": "Routes",
       "label": "/vm/docs/installer",
-      "state": "ok",
-      "detail": "200"
+      "state": "down",
+      "detail": "no answer"
     },
     {
       "section": "Routes",
@@ -234,8 +234,8 @@
     {
       "section": "Internal",
       "label": "Boltzmann",
-      "state": "ok",
-      "detail": "nothing unreleased; newest release on the asset host: yes"
+      "state": "fail",
+      "detail": "nothing unreleased; newest release on the asset host: no"
     },
     {
       "section": "Internal",
@@ -247,7 +247,7 @@
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 19 h ago"
+      "detail": "failure, 4 h ago"
     },
     {
       "section": "Internal",
