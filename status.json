@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T08:38:39Z",
+  "generated_at": "2026-12-05T09:45:30Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -240,14 +240,14 @@
     {
       "section": "Internal",
       "label": "Avogadro",
-      "state": "unknown",
-      "detail": "not readable"
+      "state": "fail",
+      "detail": "failure, 47 min ago"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 3 h ago"
+      "detail": "failure, 4 h ago"
     },
     {
       "section": "Internal",
