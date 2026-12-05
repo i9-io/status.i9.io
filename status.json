@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T21:20:33Z",
+  "generated_at": "2026-12-05T22:11:22Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -229,7 +229,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "1182 commits behind main; 22 served changes not live"
+      "detail": "1184 commits behind main; 22 served changes not live"
     },
     {
       "section": "Internal",
@@ -240,14 +240,14 @@
     {
       "section": "Internal",
       "label": "Avogadro",
-      "state": "unknown",
-      "detail": "not readable"
+      "state": "ok",
+      "detail": "success, 7 min ago"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 15 h ago"
+      "detail": "failure, 16 h ago"
     },
     {
       "section": "Internal",
