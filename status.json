@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-06T09:45:37Z",
+  "generated_at": "2026-12-06T10:02:25Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -229,13 +229,13 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "1190 commits behind main; 22 served changes not live"
+      "detail": "1191 commits behind main; 23 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "1 unreleased, oldest 7 min; newest release on the asset host: yes"
+      "detail": "1 unreleased, oldest 12 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
