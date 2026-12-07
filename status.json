@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T05:04:48Z",
+  "generated_at": "2026-12-07T05:39:30Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.11.27.002046-9d6669eb4, promoted 2026-11-27T05:16:40Z"
+      "detail": "v2026.11.27.002046-9d6669eb4, promoted 2026-11-27T05:16:40Z, 10 d ago"
     },
     {
       "section": "Latest stable",
@@ -62,6 +62,12 @@
       "label": "VM image for x86_64 exists",
       "state": "ok",
       "detail": "402228024 bytes"
+    },
+    {
+      "section": "Latest stable",
+      "label": "Latest release cut",
+      "state": "ok",
+      "detail": "v2026.12.07.051553-8e89961c5, cut 23 min ago; stable is 10 d older"
     },
     {
       "section": "Routes",
@@ -217,7 +223,7 @@
       "section": "Release and image integrity",
       "label": "The installer hands out a current binary",
       "state": "fail",
-      "detail": "red"
+      "detail": "red: arm64 2026.11.27.002046-9d6669eb4 (10 d old), x86_64 2026.11.27.002046-9d6669eb4 (10 d old); tolerance 30 h"
     },
     {
       "section": "Release and image integrity",
@@ -229,25 +235,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "1216 commits behind main; 23 served changes not live"
+      "detail": "1218 commits behind main; 23 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "nothing unreleased; newest release on the asset host: yes"
+      "detail": "1 unreleased, oldest 17 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
-      "state": "ok",
-      "detail": "success, 8 min ago"
+      "state": "unknown",
+      "detail": "not readable"
     },
     {
       "section": "Internal",
       "label": "Hubble",
-      "state": "fail",
-      "detail": "failure, 23 h ago"
+      "state": "unknown",
+      "detail": "running, started 11 min ago"
     },
     {
       "section": "Internal",
