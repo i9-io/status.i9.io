@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T09:44:51Z",
+  "generated_at": "2026-12-12T09:56:01Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.12.084551-377ade52a, cut 59 min ago; stable is 15 d older"
+      "detail": "v2026.12.12.091614-12ef5b460, cut 39 min ago; stable is 15 d older"
     },
     {
       "section": "Routes",
@@ -241,13 +241,13 @@
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "3 unreleased, oldest 46 min; newest release on the asset host: yes"
+      "detail": "1 unreleased, oldest 18 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 20 min ago; head run pending"
+      "detail": "success, 6 min ago; head run queued"
     },
     {
       "section": "Internal",
