@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T16:07:19Z",
+  "generated_at": "2026-12-13T00:54:22Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.12.150949-52e3bcbde, cut 57 min ago; stable is 15 d older"
+      "detail": "v2026.12.13.001443-15224d5b2, cut 39 min ago; stable is 15 d older"
     },
     {
       "section": "Routes",
@@ -223,7 +223,7 @@
       "section": "Release and image integrity",
       "label": "The installer hands out a current binary",
       "state": "fail",
-      "detail": "red: arm64 2026.11.27.002046-9d6669eb4 (15 d old), x86_64 2026.11.27.002046-9d6669eb4 (15 d old); tolerance 48 h"
+      "detail": "red: arm64 2026.11.27.002046-9d6669eb4 (16 d old), x86_64 2026.11.27.002046-9d6669eb4 (16 d old); tolerance 48 h"
     },
     {
       "section": "Release and image integrity",
@@ -235,13 +235,13 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "1496 commits behind main; 30 served changes not live"
+      "detail": "1526 commits behind main; 31 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "2 unreleased, oldest 32 min; newest release on the asset host: yes"
+      "detail": "2 unreleased, oldest 19 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
@@ -252,8 +252,8 @@
     {
       "section": "Internal",
       "label": "Hubble",
-      "state": "fail",
-      "detail": "failure, 10 h ago"
+      "state": "ok",
+      "detail": "success, 76 min ago"
     },
     {
       "section": "Internal",
