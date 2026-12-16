@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T16:05:19Z",
+  "generated_at": "2026-12-16T16:33:16Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.16.153128-e07fb324c, cut 33 min ago; stable is 19 d older"
+      "detail": "v2026.12.16.154751-f644f6e9d, cut 45 min ago; stable is 19 d older"
     },
     {
       "section": "Routes",
@@ -241,13 +241,13 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "86 commits behind main; 4 served changes not live"
+      "detail": "88 commits behind main; 4 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "1 unreleased, oldest 17 min; newest release on the asset host: yes"
+      "detail": "2 unreleased, oldest 19 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 10 h ago"
+      "detail": "failure, 11 h ago"
     },
     {
       "section": "Internal",
