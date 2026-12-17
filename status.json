@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T14:13:27Z",
+  "generated_at": "2026-12-17T18:45:44Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.17.134228-74abad8d3, cut 30 min ago; stable is 20 d older"
+      "detail": "v2026.12.17.180609-4acc05580, cut 39 min ago; stable is 20 d older"
     },
     {
       "section": "Routes",
@@ -241,7 +241,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "ok",
-      "detail": "live, 1 commits behind main"
+      "detail": "live, 5 commits behind main"
     },
     {
       "section": "Internal",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 8 h ago"
+      "detail": "failure, 13 h ago"
     },
     {
       "section": "Internal",
