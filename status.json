@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T19:48:10Z",
+  "generated_at": "2026-12-17T03:56:01Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.16.180229-eba7b2122, cut 105 min ago; stable is 19 d older"
+      "detail": "v2026.12.17.023734-2c703a7b9, cut 78 min ago; stable is 20 d older"
     },
     {
       "section": "Routes",
@@ -229,7 +229,7 @@
       "section": "Release and image integrity",
       "label": "The installer hands out a current binary",
       "state": "fail",
-      "detail": "red: arm64 2026.11.27.002046-9d6669eb4 (19 d old), x86_64 2026.11.27.002046-9d6669eb4 (19 d old); tolerance 48 h"
+      "detail": "red: arm64 2026.11.27.002046-9d6669eb4 (20 d old), x86_64 2026.11.27.002046-9d6669eb4 (20 d old); tolerance 48 h"
     },
     {
       "section": "Release and image integrity",
@@ -241,25 +241,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "96 commits behind main; 4 served changes not live"
+      "detail": "110 commits behind main; 4 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "2 unreleased, oldest 18 min; newest release on the asset host: yes"
+      "detail": "2 unreleased, oldest 21 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 8 min ago; head run in progress"
+      "detail": "success, 7 min ago; head run queued"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "ok",
-      "detail": "success, 24 min ago"
+      "detail": "success, 7 h ago"
     },
     {
       "section": "Internal",
