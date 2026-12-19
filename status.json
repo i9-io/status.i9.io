@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T00:45:58Z",
+  "generated_at": "2026-12-19T01:11:20Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.19.001213-199c3217b, cut 33 min ago; stable is 21 d older"
+      "detail": "v2026.12.19.001545-75027d26a, cut 55 min ago; stable is 21 d older"
     },
     {
       "section": "Routes",
@@ -247,7 +247,7 @@
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "1 unreleased, oldest 30 min; newest release on the asset host: yes"
+      "detail": "nothing unreleased; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
