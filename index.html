@@ -11,15 +11,15 @@ td.d{color:var(--muted);overflow-wrap:anywhere}
 #stale{display:none;border:2px solid var(--bad);padding:.6rem;margin:1rem 0}
 body.stale #stale{display:block}body.stale td.s{color:var(--muted)}body.stale #overall{color:var(--muted)}
 </style></head>
-<body data-generated-at="2026-12-21T11:22:07Z" data-stale-after-hours="26">
+<body data-generated-at="2026-12-21T13:03:55Z" data-stale-after-hours="26">
 <h1>i9 status</h1>
-<p id="overall" class="fail"><strong>1 problem</strong></p>
+<p id="overall" class="ok"><strong>All systems normal</strong></p>
 <div id="stale"><strong>STALE:</strong> the last probe run was <span id="stale-age"></span> ago. The rows below may not be current.</div>
-<p>Last probe run: <time datetime="2026-12-21T11:22:07Z">2026-12-21T11:22:07Z</time> (stale after 26 h)</p>
+<p>Last probe run: <time datetime="2026-12-21T13:03:55Z">2026-12-21T13:03:55Z</time> (stale after 26 h)</p>
 <h2>Latest stable</h2><table>
-<tr><td>Latest stable release</td><td class="s ok">OK</td><td class="d">v2026.11.27.002046-9d6669eb4, promoted 2026-11-27T05:16:40Z, 24 d ago</td></tr>
-<tr><td>The installer installs the stable release</td><td class="s fail">Failing</td><td class="d">the image for arm64, x86_64 names another release</td></tr>
-<tr><td>Latest release cut</td><td class="s ok">OK</td><td class="d">v2026.12.21.103700-6404528b8, cut 45 min ago; stable is 24 d older</td></tr>
+<tr><td>Latest stable release</td><td class="s ok">OK</td><td class="d">v2026.12.20.081726-8b790e95e, promoted 2026-12-21T12:57:48Z, 6 min ago</td></tr>
+<tr><td>The installer installs the stable release</td><td class="s ok">OK</td><td class="d">every arch names it; release.json is signed</td></tr>
+<tr><td>Latest release cut</td><td class="s ok">OK</td><td class="d">v2026.12.21.123621-62a4ba9fe, cut 27 min ago; stable is 28 h older</td></tr>
 </table>
 <h2>Routes</h2><table>
 <tr><td>/vm, as curl requests it</td><td class="s ok">OK</td><td class="d">200</td></tr>
@@ -27,9 +27,11 @@ body.stale #stale{display:block}body.stale td.s{color:var(--muted)}body.stale #o
 <tr><td>/vm/AGENTS.md</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/agent.md</td><td class="s ok">OK</td><td class="d">301 to https://i9.io/vm/AGENTS.md</td></tr>
 <tr><td>/vm/docs</td><td class="s ok">OK</td><td class="d">200</td></tr>
+<tr><td>/vm/docs/about</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/architecture</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/cli</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/data-handling</td><td class="s ok">OK</td><td class="d">200</td></tr>
+<tr><td>/vm/docs/faq</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/getting-started</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/gpl-source-offer</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/how-to-bridge-spans</td><td class="s ok">OK</td><td class="d">200</td></tr>
@@ -46,13 +48,14 @@ body.stale #stale{display:block}body.stale td.s{color:var(--muted)}body.stale #o
 <tr><td>/vm/docs/spans</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/support-matrix</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>/vm/docs/vdsl</td><td class="s ok">OK</td><td class="d">200</td></tr>
+<tr><td>/vm/docs/what-is-i9</td><td class="s ok">OK</td><td class="d">200</td></tr>
 <tr><td>a.i9.io/vm/manifest.json</td><td class="s ok">OK</td><td class="d">200</td></tr>
 </table>
 <h2>Release and image integrity</h2><table>
-<tr><td>i9-linux-x86_64: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">40055976 bytes</td></tr>
-<tr><td>i9-linux-arm64: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">37084272 bytes</td></tr>
-<tr><td>i9-darwin-arm64: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">35186192 bytes</td></tr>
-<tr><td>i9-windows-x86_64.exe: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">31457472 bytes</td></tr>
+<tr><td>i9-linux-x86_64: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">42870184 bytes</td></tr>
+<tr><td>i9-linux-arm64: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">39582576 bytes</td></tr>
+<tr><td>i9-darwin-arm64: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">37393856 bytes</td></tr>
+<tr><td>i9-windows-x86_64.exe: present, sha256 matches release.json</td><td class="s ok">OK</td><td class="d">34472128 bytes</td></tr>
 <tr><td>Signature and Sigstore bundle present</td><td class="s ok">OK</td><td class="d">release.json.sig 206 · release.json.sigstore.json 206</td></tr>
 <tr><td>Stable release is not withdrawn</td><td class="s ok">OK</td><td class="d">withdrawn.json 404</td></tr>
 <tr><td>VM image for arm64 exists</td><td class="s ok">OK</td><td class="d">378799396 bytes</td></tr>
@@ -62,10 +65,10 @@ body.stale #stale{display:block}body.stale td.s{color:var(--muted)}body.stale #o
 <tr><td>The VM image arches name one release</td><td class="s ok">OK</td><td class="d">ok</td></tr>
 </table>
 <h2>Internal</h2><table>
-<tr><td>Planck</td><td class="s ok">OK</td><td class="d">live, 1 commits behind main</td></tr>
-<tr><td>Boltzmann</td><td class="s ok">OK</td><td class="d">nothing unreleased; newest release on the asset host: yes</td></tr>
-<tr><td>Avogadro</td><td class="s ok">OK</td><td class="d">success, 8 min ago</td></tr>
-<tr><td>Hubble</td><td class="s ok">OK</td><td class="d">success, 5 h ago</td></tr>
+<tr><td>Planck</td><td class="s ok">OK</td><td class="d">live, 3 commits behind main</td></tr>
+<tr><td>Boltzmann</td><td class="s ok">OK</td><td class="d">1 unreleased, oldest 11 min; newest release on the asset host: yes</td></tr>
+<tr><td>Avogadro</td><td class="s ok">OK</td><td class="d">success, 110 min ago; head run pending</td></tr>
+<tr><td>Hubble</td><td class="s ok">OK</td><td class="d">success, 7 h ago</td></tr>
 <tr><td>Fermi</td><td class="s ok">OK</td><td class="d">admitted</td></tr>
 </table>
 <script>(function(){var b=document.body,t=Date.parse(b.dataset.generatedAt);
