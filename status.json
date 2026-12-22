@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T10:58:12Z",
+  "generated_at": "2026-12-22T13:49:10Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.22.055416-34721d6bc, promoted 2026-12-22T08:46:23Z, 2 h ago"
+      "detail": "v2026.12.22.085257-367a7b549, promoted 2026-12-22T13:11:39Z, 37 min ago"
     },
     {
       "section": "Latest stable",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "378692764 bytes"
+      "detail": "378748219 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "406474583 bytes"
+      "detail": "406540884 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.22.102546-4b479fb3a, cut 32 min ago; stable is 4 h older"
+      "detail": "v2026.12.22.131838-291e73f29, cut 30 min ago; stable is 4 h older"
     },
     {
       "section": "Routes",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "34 commits behind main; 1 served changes not live"
+      "detail": "35 commits behind main; 1 served changes not live"
     },
     {
       "section": "Internal",
@@ -271,13 +271,13 @@
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 9 min ago; head run queued"
+      "detail": "success, 8 min ago"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "ok",
-      "detail": "success, 5 h ago"
+      "detail": "success, 8 h ago"
     },
     {
       "section": "Internal",
