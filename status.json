@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T16:24:28Z",
+  "generated_at": "2026-12-24T17:56:48Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.24.091052-e57f432dd, promoted 2026-12-24T11:51:06Z, 4 h ago"
+      "detail": "v2026.12.24.154826-c124c081c, promoted 2026-12-24T17:51:25Z, 5 min ago"
     },
     {
       "section": "Latest stable",
@@ -19,13 +19,13 @@
       "section": "Release and image integrity",
       "label": "i9-linux-x86_64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "43242848 bytes"
+      "detail": "43244064 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-linux-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "39824304 bytes"
+      "detail": "39825712 bytes"
     },
     {
       "section": "Release and image integrity",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "378839990 bytes"
+      "detail": "378880421 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "406853906 bytes"
+      "detail": "406797019 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.24.154826-c124c081c, cut 36 min ago; stable is 6 h older"
+      "detail": "v2026.12.24.164543-93817efd7, cut 71 min ago; stable is 57 min older"
     },
     {
       "section": "Routes",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "81 commits behind main; 5 served changes not live"
+      "detail": "82 commits behind main; 5 served changes not live"
     },
     {
       "section": "Internal",
@@ -271,13 +271,13 @@
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 8 min ago; head run queued"
+      "detail": "success, 7 min ago"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 11 h ago"
+      "detail": "cancelled, 12 h ago"
     },
     {
       "section": "Internal",
