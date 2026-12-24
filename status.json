@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T11:25:02Z",
+  "generated_at": "2026-12-24T12:34:59Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.22.162100-afa21829f, promoted 2026-12-22T18:06:32Z, 41 h ago"
+      "detail": "v2026.12.24.091052-e57f432dd, promoted 2026-12-24T11:51:06Z, 43 min ago"
     },
     {
       "section": "Latest stable",
@@ -19,25 +19,25 @@
       "section": "Release and image integrity",
       "label": "i9-linux-x86_64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "42968224 bytes"
+      "detail": "43242848 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-linux-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "39652848 bytes"
+      "detail": "39824304 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-darwin-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "37526128 bytes"
+      "detail": "37725152 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-windows-x86_64.exe: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "34668736 bytes"
+      "detail": "34865344 bytes"
     },
     {
       "section": "Release and image integrity",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "378732221 bytes"
+      "detail": "378839990 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "406562295 bytes"
+      "detail": "406853906 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.24.104334-207cfe1ca, cut 41 min ago; stable is 42 h older"
+      "detail": "v2026.12.24.115756-50ef98c2b, cut 37 min ago; stable is 2 h older"
     },
     {
       "section": "Routes",
@@ -259,25 +259,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "77 commits behind main; 5 served changes not live"
+      "detail": "79 commits behind main; 5 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "nothing unreleased; newest release on the asset host: yes"
+      "detail": "1 unreleased, oldest 21 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 7 min ago"
+      "detail": "success, 8 min ago; head run in progress"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 6 h ago"
+      "detail": "cancelled, 7 h ago"
     },
     {
       "section": "Internal",
