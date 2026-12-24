@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T03:03:37Z",
+  "generated_at": "2026-12-24T04:12:20Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.22.162100-afa21829f, promoted 2026-12-22T18:06:32Z, 32 h ago"
+      "detail": "v2026.12.22.162100-afa21829f, promoted 2026-12-22T18:06:32Z, 34 h ago"
     },
     {
       "section": "Latest stable",
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.24.021513-5dd1b4b9b, cut 48 min ago; stable is 33 h older"
+      "detail": "v2026.12.24.030819-645a92402, cut 64 min ago; stable is 34 h older"
     },
     {
       "section": "Routes",
@@ -259,25 +259,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "69 commits behind main; 5 served changes not live"
+      "detail": "71 commits behind main; 5 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "nothing unreleased; newest release on the asset host: yes"
+      "detail": "1 unreleased, oldest 26 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 8 min ago"
+      "detail": "success, 25 h ago; head run queued"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 21 h ago"
+      "detail": "cancelled, 22 h ago"
     },
     {
       "section": "Internal",
