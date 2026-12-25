@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T04:15:49Z",
+  "generated_at": "2026-12-25T04:54:08Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.25.003537-75ff3014b, promoted 2026-12-25T03:17:39Z, 58 min ago"
+      "detail": "v2026.12.25.004918-49e8b97a4, promoted 2026-12-25T04:34:13Z, 19 min ago"
     },
     {
       "section": "Latest stable",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "379039069 bytes"
+      "detail": "378911635 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "406938042 bytes"
+      "detail": "407011345 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.25.033326-a2c41a0c0, cut 42 min ago; stable is 2 h older"
+      "detail": "v2026.12.25.042425-c1c629a95, cut 29 min ago; stable is 3 h older"
     },
     {
       "section": "Routes",
@@ -259,25 +259,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "95 commits behind main; 6 served changes not live"
+      "detail": "97 commits behind main; 6 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "nothing unreleased; newest release on the asset host: yes"
+      "detail": "1 unreleased, oldest 14 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 8 min ago"
+      "detail": "success, 8 min ago; head run in progress"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 22 h ago"
+      "detail": "cancelled, 23 h ago"
     },
     {
       "section": "Internal",
