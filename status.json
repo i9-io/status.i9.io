@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T14:17:36Z",
+  "generated_at": "2026-12-25T15:01:19Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.25.101236-1fb68f443, promoted 2026-12-25T12:08:02Z, 2 h ago"
+      "detail": "v2026.12.25.121424-1c7834ff9, promoted 2026-12-25T14:25:48Z, 35 min ago"
     },
     {
       "section": "Latest stable",
       "label": "The installer installs the stable release",
-      "state": "fail",
-      "detail": "the image for arm64 names another release"
+      "state": "ok",
+      "detail": "every arch names it; release.json is signed"
     },
     {
       "section": "Release and image integrity",
@@ -61,13 +61,13 @@
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "407011001 bytes"
+      "detail": "406981654 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.25.134735-e7ca75df3, cut 30 min ago; stable is 3 h older"
+      "detail": "v2026.12.25.143151-447ff6293, cut 29 min ago; stable is 2 h older"
     },
     {
       "section": "Routes",
@@ -240,8 +240,8 @@
     {
       "section": "Release and image integrity",
       "label": "Published binaries and VM images are one build",
-      "state": "fail",
-      "detail": "red"
+      "state": "ok",
+      "detail": "ok"
     },
     {
       "section": "Release and image integrity",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "106 commits behind main; 6 served changes not live"
+      "detail": "107 commits behind main; 6 served changes not live"
     },
     {
       "section": "Internal",
@@ -277,7 +277,7 @@
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 8 h ago"
+      "detail": "cancelled, 9 h ago"
     },
     {
       "section": "Internal",
