@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T02:19:52Z",
+  "generated_at": "2026-12-25T03:35:48Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.24.214750-dc80c8808, promoted 2026-12-25T00:24:24Z, 115 min ago"
+      "detail": "v2026.12.25.003537-75ff3014b, promoted 2026-12-25T03:17:39Z, 18 min ago"
     },
     {
       "section": "Latest stable",
@@ -19,13 +19,13 @@
       "section": "Release and image integrity",
       "label": "i9-linux-x86_64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "43289568 bytes"
+      "detail": "43296352 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-linux-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "39860464 bytes"
+      "detail": "39866736 bytes"
     },
     {
       "section": "Release and image integrity",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "379074070 bytes"
+      "detail": "379039069 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "406956370 bytes"
+      "detail": "406938042 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.25.004918-49e8b97a4, cut 90 min ago; stable is 3 h older"
+      "detail": "v2026.12.25.021444-c7d4ae56e, cut 81 min ago; stable is 99 min older"
     },
     {
       "section": "Routes",
@@ -259,25 +259,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "93 commits behind main; 6 served changes not live"
+      "detail": "95 commits behind main; 6 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "2 unreleased, oldest 40 min; newest release on the asset host: yes"
+      "detail": "2 unreleased, oldest 12 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 9 min ago; head run in progress"
+      "detail": "success, 7 min ago; head run queued"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 20 h ago"
+      "detail": "cancelled, 22 h ago"
     },
     {
       "section": "Internal",
