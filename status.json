@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T16:39:47Z",
+  "generated_at": "2026-12-26T17:23:22Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.26.073403-7f65120bc, promoted 2026-12-26T10:13:05Z, 6 h ago"
+      "detail": "v2026.12.26.141439-b42fd219e, promoted 2026-12-26T17:14:02Z, 9 min ago"
     },
     {
       "section": "Latest stable",
@@ -19,19 +19,19 @@
       "section": "Release and image integrity",
       "label": "i9-linux-x86_64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "43301728 bytes"
+      "detail": "43320672 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-linux-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "39872304 bytes"
+      "detail": "39889520 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-darwin-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "37774304 bytes"
+      "detail": "37790688 bytes"
     },
     {
       "section": "Release and image integrity",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "379417591 bytes"
+      "detail": "379084602 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "407063983 bytes"
+      "detail": "406909394 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.26.155613-b00f8b934, cut 43 min ago; stable is 8 h older"
+      "detail": "v2026.12.26.160950-7f35869f1, cut 73 min ago; stable is 115 min older"
     },
     {
       "section": "Routes",
@@ -259,19 +259,19 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "127 commits behind main; 6 served changes not live"
+      "detail": "129 commits behind main; 6 served changes not live"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "2 unreleased, oldest 42 min; newest release on the asset host: yes"
+      "detail": "2 unreleased, oldest 17 min; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 8 min ago; head run in progress"
+      "detail": "success, 51 min ago; head run pending"
     },
     {
       "section": "Internal",
