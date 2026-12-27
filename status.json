@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T01:38:11Z",
+  "generated_at": "2026-12-27T04:58:47Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.26.155613-b00f8b934, promoted 2026-12-26T19:07:58Z, 6 h ago"
+      "detail": "v2026.12.27.010842-46a3c916b, promoted 2026-12-27T04:23:14Z, 35 min ago"
     },
     {
       "section": "Latest stable",
@@ -19,19 +19,19 @@
       "section": "Release and image integrity",
       "label": "i9-linux-x86_64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "43322144 bytes"
+      "detail": "43332320 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-linux-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "39890928 bytes"
+      "detail": "39902512 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-darwin-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "37790688 bytes"
+      "detail": "37807200 bytes"
     },
     {
       "section": "Release and image integrity",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "379020890 bytes"
+      "detail": "379079495 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "406951068 bytes"
+      "detail": "407027506 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.27.010842-46a3c916b, cut 29 min ago; stable is 9 h older"
+      "detail": "v2026.12.27.042906-e53f450f7, cut 29 min ago; stable is 3 h older"
     },
     {
       "section": "Routes",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "135 commits behind main; 6 served changes not live"
+      "detail": "137 commits behind main; 6 served changes not live"
     },
     {
       "section": "Internal",
@@ -271,13 +271,13 @@
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 8 min ago"
+      "detail": "success, 7 min ago"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "cancelled, 20 h ago"
+      "detail": "cancelled, 23 h ago"
     },
     {
       "section": "Internal",
