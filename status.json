@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T09:44:45Z",
+  "generated_at": "2026-12-28T09:49:42Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.28.032130-09300ef0e, promoted 2026-12-28T08:52:38Z, 52 min ago"
+      "detail": "v2026.12.28.032130-09300ef0e, promoted 2026-12-28T08:52:38Z, 57 min ago"
     },
     {
       "section": "Latest stable",
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.28.085831-ff9b4c102, cut 46 min ago; stable is 5 h older"
+      "detail": "v2026.12.28.085831-ff9b4c102, cut 51 min ago; stable is 5 h older"
     },
     {
       "section": "Routes",
@@ -271,7 +271,7 @@
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 24 min ago"
+      "detail": "success, 29 min ago"
     },
     {
       "section": "Internal",
