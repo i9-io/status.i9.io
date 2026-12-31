@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T16:14:56Z",
+  "generated_at": "2026-12-31T18:17:48Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2026.12.31.020636-ead4fe1a5, promoted 2026-12-31T08:46:14Z, 7 h ago"
+      "detail": "v2026.12.31.152147-a78e37113, promoted 2026-12-31T17:41:12Z, 36 min ago"
     },
     {
       "section": "Latest stable",
@@ -19,13 +19,13 @@
       "section": "Release and image integrity",
       "label": "i9-linux-x86_64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "43439008 bytes"
+      "detail": "43439328 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "i9-linux-arm64: present, sha256 matches release.json",
       "state": "ok",
-      "detail": "39990768 bytes"
+      "detail": "39990960 bytes"
     },
     {
       "section": "Release and image integrity",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "379423479 bytes"
+      "detail": "379382950 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "407117143 bytes"
+      "detail": "407227865 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2026.12.31.152147-a78e37113, cut 53 min ago; stable is 13 h older"
+      "detail": "v2026.12.31.174743-3e5a6670b, cut 30 min ago; stable is 2 h older"
     },
     {
       "section": "Routes",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "fail",
-      "detail": "14 commits behind main; 5 served changes not live"
+      "detail": "15 commits behind main; 5 served changes not live"
     },
     {
       "section": "Internal",
@@ -271,13 +271,13 @@
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 28 min ago; head run queued"
+      "detail": "success, 7 min ago"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "fail",
-      "detail": "failure, 10 h ago"
+      "detail": "failure, 12 h ago"
     },
     {
       "section": "Internal",
