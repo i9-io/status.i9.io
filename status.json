@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T18:25:28Z",
+  "generated_at": "2027-01-01T20:01:32Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2027.01.01.095558-24ebe87bd, promoted 2027-01-01T17:43:53Z, 41 min ago"
+      "detail": "v2027.01.01.095558-24ebe87bd, promoted 2027-01-01T17:43:53Z, 2 h ago"
     },
     {
       "section": "Latest stable",
@@ -67,7 +67,7 @@
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2027.01.01.174951-48dc722b4, cut 35 min ago; stable is 7 h older"
+      "detail": "v2027.01.01.192153-82110a047, cut 39 min ago; stable is 9 h older"
     },
     {
       "section": "Routes",
@@ -259,7 +259,7 @@
       "section": "Internal",
       "label": "Planck",
       "state": "ok",
-      "detail": "live, 11 commits behind main"
+      "detail": "live, 43 commits behind main"
     },
     {
       "section": "Internal",
@@ -277,7 +277,7 @@
       "section": "Internal",
       "label": "Hubble",
       "state": "ok",
-      "detail": "success, 12 h ago"
+      "detail": "success, 13 h ago"
     },
     {
       "section": "Internal",
