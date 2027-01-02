@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02T15:16:34Z",
+  "generated_at": "2027-01-02T15:27:48Z",
   "stale_after_hours": 26,
   "items": [
     {
@@ -265,19 +265,19 @@
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "17 unreleased, oldest 5 h; newest release on the asset host: yes"
+      "detail": "20 unreleased, oldest 5 h; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
       "state": "ok",
-      "detail": "success, 90 min ago; head run not started"
+      "detail": "success, 102 min ago; head run not started"
     },
     {
       "section": "Internal",
       "label": "Hubble",
       "state": "ok",
-      "detail": "success, 9 h ago"
+      "detail": "success, 10 h ago"
     },
     {
       "section": "Internal",
