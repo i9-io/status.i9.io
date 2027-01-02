@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T22:03:35Z",
+  "generated_at": "2027-01-02T06:46:07Z",
   "stale_after_hours": 26,
   "items": [
     {
       "section": "Latest stable",
       "label": "Latest stable release",
       "state": "ok",
-      "detail": "v2027.01.01.095558-24ebe87bd, promoted 2027-01-01T17:43:53Z, 4 h ago"
+      "detail": "v2027.01.01.213552-ef8cae7e7, promoted 2027-01-02T03:03:59Z, 3 h ago"
     },
     {
       "section": "Latest stable",
@@ -55,19 +55,19 @@
       "section": "Release and image integrity",
       "label": "VM image for arm64 exists",
       "state": "ok",
-      "detail": "379693945 bytes"
+      "detail": "379668544 bytes"
     },
     {
       "section": "Release and image integrity",
       "label": "VM image for x86_64 exists",
       "state": "ok",
-      "detail": "407736336 bytes"
+      "detail": "407783968 bytes"
     },
     {
       "section": "Latest stable",
       "label": "Latest release cut",
       "state": "ok",
-      "detail": "v2027.01.01.213552-ef8cae7e7, cut 27 min ago; stable is 11 h older"
+      "detail": "v2027.01.01.213552-ef8cae7e7, cut 9 h ago; stable is 0 min older"
     },
     {
       "section": "Routes",
@@ -259,25 +259,25 @@
       "section": "Internal",
       "label": "Planck",
       "state": "ok",
-      "detail": "live, 45 commits behind main"
+      "detail": "live, 0 commits behind main"
     },
     {
       "section": "Internal",
       "label": "Boltzmann",
       "state": "ok",
-      "detail": "nothing unreleased; newest release on the asset host: yes"
+      "detail": "24 unreleased, oldest 7 h; newest release on the asset host: yes"
     },
     {
       "section": "Internal",
       "label": "Avogadro",
-      "state": "ok",
-      "detail": "success, 8 min ago"
+      "state": "fail",
+      "detail": "failure, 6 h ago; head run not started"
     },
     {
       "section": "Internal",
       "label": "Hubble",
-      "state": "ok",
-      "detail": "success, 15 h ago"
+      "state": "unknown",
+      "detail": "running, started 82 min ago"
     },
     {
       "section": "Internal",
